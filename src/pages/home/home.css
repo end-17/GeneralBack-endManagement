@@ -1,0 +1,103 @@
+.home img{
+  width: 150px;
+  height:150px;
+  border-radius: 50%;
+  margin-right: 40px;
+}
+
+.home .name{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+/* 要让两个块级元素并排,要在父元素开启flex布局 */
+.home .user {
+  display:flex;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  
+}
+
+.card-divider {
+  height: 1px;
+  background: #e8e8e8;
+  margin: 10px 0 20px 0;
+}
+
+.home .login-info {
+  /* 关键：让整个登录信息和头像左对齐 */
+  padding-left: 0px !important;
+  margin-left: 0px !important;
+}
+
+.home .login-info p{
+  line-height: 28px;
+  font-size:14px;
+  color:#999999;
+  display: flex;
+  justify-content: space-between;
+  width: 240px; /* 固定宽度，保证值对齐 */
+}
+
+.home .login-info p span {
+  color: #666666;
+  margin-left: 60px;
+  margin-left: 0;
+}
+
+.nth-card {
+  margin-top: 4px;
+}
+
+.home .num {
+  display: flex;
+  /* 页面超出宽度时自动换行 */
+  flex-wrap: wrap;
+  /* 自动对齐 */
+  justify-content: space-between;
+  margin-left: 4px;
+}
+
+.home .num .ant-card {
+  width: 33%;
+}
+
+.home .num .ant-card-body {
+  display: flex;
+  padding: 10px 25px;
+}
+
+.home .num .icon-box {
+  width: 80px;
+  height:80px;
+  text-align:center;
+  line-height:85px;
+  color:#fff;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius:5px ;
+}
+
+.home .anticon {
+  font-size:30px;
+}
+
+.home .num .detail {
+  margin-left: 15px;
+}
+
+.home .num .detail .num {
+  font-size:30px;
+  margin-bottom: 10px;
+}
+
+.home .num .detail .txt {
+  font-size: 14px;
+  text-align:center;
+  color:#999999;
+}
+
+.home .graph {
+  display: flex;
+  margin-top: 20px;
+}

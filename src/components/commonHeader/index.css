@@ -1,0 +1,6 @@
+.header-container{
+  display:flex;
+  /* 让盒子里面的所有元素两端对齐,中间空白自动分配 */
+  justify-content: space-between;
+  align-items: center;
+}
